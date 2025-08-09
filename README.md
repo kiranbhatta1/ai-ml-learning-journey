@@ -1,2 +1,7 @@
-# ai-ml-learning-journey
-This is my personal repository to document everything I’m learning about Artificial Intelligence and Machine Learning. It includes study notes, hands-on practice with datasets, beginner-friendly machine learning projects, and curated resources. The goal is to build a strong foundation in AI/ML by combining theory with practical coding experience.
+ AI/ML Learning Journey
+
+This repository documents my learning journey in Artificial Intelligence and Machine Learning. It includes study notes, hands-on projects, experiments, and helpful resources I'm exploring along the way.
+
+Author
+Kiran Bhatta(https://github.com/kiranbhatta1)
+
